@@ -1,0 +1,4 @@
+tlbot_venv
+.env
+config*
+service_account.json
